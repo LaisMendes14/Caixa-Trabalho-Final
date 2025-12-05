@@ -1,0 +1,28 @@
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\CaixaSupermercado_Final\bin\Debug\net8.0-windows\CaixaSupermercado.exe
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\CaixaSupermercado_Final\bin\Debug\net8.0-windows\CaixaSupermercado.deps.json
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\CaixaSupermercado_Final\bin\Debug\net8.0-windows\CaixaSupermercado.runtimeconfig.json
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\CaixaSupermercado_Final\bin\Debug\net8.0-windows\CaixaSupermercado.dll
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\CaixaSupermercado_Final\bin\Debug\net8.0-windows\CaixaSupermercado.pdb
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\CaixaSupermercado_Final\obj\Debug\net8.0-windows\CaixaSupermercado.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\CaixaSupermercado_Final\obj\Debug\net8.0-windows\CaixaSupermercado.AssemblyInfoInputs.cache
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\CaixaSupermercado_Final\obj\Debug\net8.0-windows\CaixaSupermercado.AssemblyInfo.cs
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\CaixaSupermercado_Final\obj\Debug\net8.0-windows\CaixaSupermercado.csproj.CoreCompileInputs.cache
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\CaixaSupermercado_Final\obj\Debug\net8.0-windows\CaixaSupermercado.dll
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\CaixaSupermercado_Final\obj\Debug\net8.0-windows\refint\CaixaSupermercado.dll
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\CaixaSupermercado_Final\obj\Debug\net8.0-windows\CaixaSupermercado.pdb
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\CaixaSupermercado_Final\obj\Debug\net8.0-windows\CaixaSupermercado.genruntimeconfig.cache
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\CaixaSupermercado_Final\obj\Debug\net8.0-windows\ref\CaixaSupermercado.dll
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\Lais  Faculdade\CaixaSupermercado_Final\bin\Debug\net8.0-windows\CaixaSupermercado.exe
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\Lais  Faculdade\CaixaSupermercado_Final\bin\Debug\net8.0-windows\CaixaSupermercado.deps.json
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\Lais  Faculdade\CaixaSupermercado_Final\bin\Debug\net8.0-windows\CaixaSupermercado.runtimeconfig.json
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\Lais  Faculdade\CaixaSupermercado_Final\bin\Debug\net8.0-windows\CaixaSupermercado.dll
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\Lais  Faculdade\CaixaSupermercado_Final\bin\Debug\net8.0-windows\CaixaSupermercado.pdb
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\Lais  Faculdade\CaixaSupermercado_Final\obj\Debug\net8.0-windows\CaixaSupermercado.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\Lais  Faculdade\CaixaSupermercado_Final\obj\Debug\net8.0-windows\CaixaSupermercado.AssemblyInfoInputs.cache
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\Lais  Faculdade\CaixaSupermercado_Final\obj\Debug\net8.0-windows\CaixaSupermercado.AssemblyInfo.cs
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\Lais  Faculdade\CaixaSupermercado_Final\obj\Debug\net8.0-windows\CaixaSupermercado.csproj.CoreCompileInputs.cache
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\Lais  Faculdade\CaixaSupermercado_Final\obj\Debug\net8.0-windows\CaixaSupermercado.dll
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\Lais  Faculdade\CaixaSupermercado_Final\obj\Debug\net8.0-windows\refint\CaixaSupermercado.dll
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\Lais  Faculdade\CaixaSupermercado_Final\obj\Debug\net8.0-windows\CaixaSupermercado.pdb
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\Lais  Faculdade\CaixaSupermercado_Final\obj\Debug\net8.0-windows\CaixaSupermercado.genruntimeconfig.cache
+c:\Users\LaisTeixeira\OneDrive - evacybersec\Área de Trabalho\Lais  Faculdade\CaixaSupermercado_Final\obj\Debug\net8.0-windows\ref\CaixaSupermercado.dll
